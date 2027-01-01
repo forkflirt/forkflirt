@@ -221,3 +221,8 @@ Plug Puppy LLC has not received any gag orders, National Security Letters, or no
 As of **2026-12-01**, Plug Puppy LLC has not received any government warrants, subpoenas, court orders, or surveillance demands.
 Plug Puppy LLC has not received any gag orders, National Security Letters, or non-disclosure requirements.
 ### Warrant Canary - 2026-12-01
+
+### Warrant Canary - 2027-01-01
+As of **2027-01-01**, Plug Puppy LLC has not received any government warrants, subpoenas, court orders, or surveillance demands.
+Plug Puppy LLC has not received any gag orders, National Security Letters, or non-disclosure requirements.
+### Warrant Canary - 2027-01-01
